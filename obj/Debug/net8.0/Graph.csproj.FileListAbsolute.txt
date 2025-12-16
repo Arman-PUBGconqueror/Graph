@@ -1,0 +1,14 @@
+c:\Users\arman\Graph\bin\Debug\net8.0\Graph.exe
+c:\Users\arman\Graph\bin\Debug\net8.0\Graph.deps.json
+c:\Users\arman\Graph\bin\Debug\net8.0\Graph.runtimeconfig.json
+c:\Users\arman\Graph\bin\Debug\net8.0\Graph.dll
+c:\Users\arman\Graph\bin\Debug\net8.0\Graph.pdb
+c:\Users\arman\Graph\obj\Debug\net8.0\Graph.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\arman\Graph\obj\Debug\net8.0\Graph.AssemblyInfoInputs.cache
+c:\Users\arman\Graph\obj\Debug\net8.0\Graph.AssemblyInfo.cs
+c:\Users\arman\Graph\obj\Debug\net8.0\Graph.csproj.CoreCompileInputs.cache
+c:\Users\arman\Graph\obj\Debug\net8.0\Graph.dll
+c:\Users\arman\Graph\obj\Debug\net8.0\refint\Graph.dll
+c:\Users\arman\Graph\obj\Debug\net8.0\Graph.pdb
+c:\Users\arman\Graph\obj\Debug\net8.0\Graph.genruntimeconfig.cache
+c:\Users\arman\Graph\obj\Debug\net8.0\ref\Graph.dll
